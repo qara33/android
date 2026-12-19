@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote  name="losplus"
+           fetch="https://github.com/"
+           revision="refs/heads/17" />
+
+  <!-- LOS+ core repositories -->
+  <project path="frameworks/base" name="qara33/frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="losplus" />
+  <project path="packages/apps/Settings" name="qara33/packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="losplus" />
+  <project path="packages/apps/Settings/PlusExtra" name="qara33/packages_apps_PlusExtra" remote="losplus" />
+  <project path="vendor/lineage" name="qara33/vendor_lineage" remote="losplus" />
+
+  <!-- GMS (MindTheGapps fork) -->
+  <project path="vendor/gapps" name="qara33/vendor_gapps" remote="losplus" />
+
+  <!-- LMOFreeform & Sidebar -->
+  <project path="packages/apps/LMOFreeform" name="qara33/packages_apps_LMOFreeform" remote="losplus" />
+
+</manifest>
